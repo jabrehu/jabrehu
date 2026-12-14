@@ -52,7 +52,7 @@ Claude for Finance &middot; Responsible Vibe Coding &middot; Claude Code: Build 
 
 ### Path
 
-- **2014 → now** — Senior PHP Developer, remote for US clients: web applications with PHP frameworks and CMS platforms, front-end, integrations and documentation.
+- **2014 → now** — Senior PHP Developer → Senior Full Stack, remote for US clients: web applications with PHP frameworks and CMS platforms, front-end, integrations and documentation. In recent years the stack moved to **NestJS and Angular with TypeScript**: multi-tenant SaaS, REST APIs and integrations, Flutter for mobile, Docker and Kubernetes in the cloud, and AI-assisted delivery backed by TDD and automated gates.
 - **2013 → 2014** — Center Application Leader: project control, requirements analysis and delivery estimation.
 - **2011 → 2013** — Web &amp; PHP Developer, remote for Spain and US: manufacturing process products, multimedia content platforms, thematic portals.
 - **2007 → 2011** — Systems Analyst &amp; Programmer: PHP/MySQL, XML/XSLT, .NET, Delphi, later development planning and quality control.
@@ -98,7 +98,7 @@ Claude para Finanzas &middot; Vibe Coding: de forma responsable &middot; Curso c
 
 ### Trayectoria
 
-- **2014 → hoy** — Desarrollador PHP Sr, remoto para clientes en EE.UU.: aplicaciones web con frameworks PHP y CMS, front-end, integraciones y documentación.
+- **2014 → hoy** — Desarrollador PHP Sr → Senior Full Stack, remoto para clientes en EE.UU.: aplicaciones web con frameworks PHP y CMS, front-end, integraciones y documentación. En los últimos años el stack se modernize hacia **NestJS y Angular con TypeScript**: SaaS multi-tenant, APIs REST e integraciones, Flutter para mobile, Docker y Kubernetes en la nube, y delivery asistido con IA sobre TDD y gates automatizados.
 - **2013 → 2014** — Center Application Leader: control de proyectos, análisis de requisitos y estimación de entregas.
 - **2011 → 2013** — Desarrollador Web y PHP Sr, remoto para España y EE.UU.: productos de gestión de procesos de fabricación, plataformas de contenidos multimedia y portales temáticos.
 - **2007 → 2011** — Analista-Programador: PHP/MySQL, XML/XSLT, .NET y Delphi; luego planificación de desarrollo y control de calidad.
